@@ -1,0 +1,101 @@
+priority,metro_area,zip_code,area_name,primary_niche_focus,est_businesses_low,est_businesses_high,suburban_urban,median_hh_income,notes
+1,Houston-Katy-Cypress,77493,Katy (West),HVAC/Plumbing/Electrical,200,350,Suburban,$95K,#1 hottest zip in US (Opendoor 2024)
+1,Houston-Katy-Cypress,77433,Cypress,HVAC/Plumbing/Electrical,200,300,Suburban,$105K,#2 hottest zip in US
+1,Houston-Katy-Cypress,77449,Katy (Central),HVAC/Plumbing/Electrical,150,250,Suburban,$70K,High density and more affordable area
+1,Houston-Katy-Cypress,77084,Houston (West),HVAC/Plumbing/Electrical,200,300,Suburban,$55K,High contractor density
+1,Houston-Katy-Cypress,77429,Cypress (North),HVAC/Plumbing/Electrical,150,250,Suburban,$100K,Growing fast
+1,Houston-Katy-Cypress,77388,Spring,HVAC/Plumbing/Electrical,150,250,Suburban,$75K,North Houston growth corridor
+1,Houston-Katy-Cypress,77379,Spring (West),HVAC/Plumbing/Electrical,150,250,Suburban,$85K,Established suburban
+1,Houston-Katy-Cypress,77346,Humble/Atascocita,HVAC/Plumbing/Electrical,150,250,Suburban,$80K,Northeast growth area
+1,Houston-Katy-Cypress,77375,Tomball,HVAC/Plumbing/Electrical,120,200,Suburban,$90K,Rapid development
+1,Houston-Katy-Cypress,77064,Houston (NW),HVAC/Plumbing/Electrical,150,250,Suburban,$60K,Dense commercial area
+2,San Antonio-New Braunfels,78253,Helotes/Far West SA,HVAC/Plumbing/Electrical,120,200,Suburban,$95K,#3 hottest zip in US
+2,San Antonio-New Braunfels,78130,New Braunfels,HVAC/Plumbing/Electrical,100,180,Suburban,$70K,Fast growing satellite city
+2,San Antonio-New Braunfels,78245,West San Antonio,HVAC/Plumbing/Electrical,100,180,Suburban,$65K,New development area
+2,San Antonio-New Braunfels,78254,Far Northwest SA,HVAC/Plumbing/Electrical,100,180,Suburban,$80K,Growing corridor
+2,San Antonio-New Braunfels,78260,Stone Oak,HVAC/Plumbing/Electrical,80,150,Suburban,$110K,Affluent area - med spa opportunity
+2,San Antonio-New Braunfels,78249,Medical Center area,HVAC/Plumbing/Electrical,80,150,Urban,$55K,Dense services area
+2,San Antonio-New Braunfels,78240,Northwest SA,HVAC/Plumbing/Electrical,100,180,Suburban,$50K,Commercial corridor
+2,San Antonio-New Braunfels,78230,North Central SA,HVAC/Plumbing/Electrical,80,150,Suburban,$65K,Established area
+2,San Antonio-New Braunfels,78216,Airport area,HVAC/Plumbing/Electrical,80,150,Urban,$45K,Commercial heavy
+2,San Antonio-New Braunfels,78209,Alamo Heights,HVAC/Plumbing/Electrical,60,120,Urban,$90K,Affluent - premium services
+3,Tampa-St. Petersburg,33647,Tampa Palms/New Tampa,HVAC/Plumbing/Electrical,120,200,Suburban,$85K,Growing suburban corridor
+3,Tampa-St. Petersburg,33626,Westchase,HVAC/Plumbing/Electrical,100,180,Suburban,$80K,Established suburban
+3,Tampa-St. Petersburg,33618,Carrollwood,HVAC/Plumbing/Electrical,120,200,Suburban,$65K,High density area
+3,Tampa-St. Petersburg,34638,Land O' Lakes,HVAC/Plumbing/Electrical,100,180,Suburban,$75K,Fast growing Pasco County
+3,Tampa-St. Petersburg,34639,Land O' Lakes (East),HVAC/Plumbing/Electrical,80,150,Suburban,$80K,New development
+3,Tampa-St. Petersburg,33556,Odessa,HVAC/Plumbing/Electrical,80,150,Suburban,$70K,Growing suburb
+3,Tampa-St. Petersburg,33558,Lutz,HVAC/Plumbing/Electrical,100,180,Suburban,$75K,North Tampa growth
+3,Tampa-St. Petersburg,34668,Port Richey,HVAC/Plumbing/Electrical,80,150,Suburban,$45K,Affordable area high demand
+3,Tampa-St. Petersburg,33613,University area,HVAC/Plumbing/Electrical,100,180,Urban,$40K,Dense commercial
+3,Tampa-St. Petersburg,33610,East Tampa,HVAC/Plumbing/Electrical,100,180,Urban,$35K,Underserved market
+4,Orlando-Kissimmee,34787,Winter Garden,HVAC/Plumbing/Electrical,100,180,Suburban,$80K,Growing west Orlando
+4,Orlando-Kissimmee,34786,Windermere,HVAC/Plumbing/Electrical,80,150,Suburban,$120K,Affluent area
+4,Orlando-Kissimmee,32832,Lake Nona,HVAC/Plumbing/Electrical,80,150,Suburban,$90K,Fastest growing area in Orlando
+4,Orlando-Kissimmee,34747,Kissimmee (West),HVAC/Plumbing/Electrical,80,150,Suburban,$55K,Tourism-adjacent services
+4,Orlando-Kissimmee,32836,Dr. Phillips,HVAC/Plumbing/Electrical,80,150,Suburban,$85K,Established affluent suburb
+4,Orlando-Kissimmee,32824,South Orlando,HVAC/Plumbing/Electrical,80,150,Suburban,$55K,Growing south corridor
+4,Orlando-Kissimmee,34746,Kissimmee,HVAC/Plumbing/Electrical,80,150,Urban,$45K,Dense services area
+4,Orlando-Kissimmee,32828,Avalon Park/East Orlando,HVAC/Plumbing/Electrical,80,150,Suburban,$70K,Master-planned community growth
+4,Orlando-Kissimmee,32825,East Orlando,HVAC/Plumbing/Electrical,80,150,Suburban,$55K,Expanding east side
+4,Orlando-Kissimmee,32819,International Drive area,HVAC/Plumbing/Electrical,80,150,Urban,$45K,Tourism + residential mix
+5,Phoenix-Mesa-Scottsdale,85281,Tempe,HVAC/Plumbing/Electrical,150,250,Urban,$50K,ASU area - high density
+5,Phoenix-Mesa-Scottsdale,85251,Old Town Scottsdale,HVAC/Plumbing/Electrical,120,200,Urban,$65K,Premium services area
+5,Phoenix-Mesa-Scottsdale,85202,Mesa (Central),HVAC/Plumbing/Electrical,120,200,Suburban,$50K,Core Mesa services
+5,Phoenix-Mesa-Scottsdale,85226,Chandler (West),HVAC/Plumbing/Electrical,120,200,Suburban,$85K,Tech corridor suburbs
+5,Phoenix-Mesa-Scottsdale,85224,Chandler (Central),HVAC/Plumbing/Electrical,100,180,Suburban,$70K,Established Chandler
+5,Phoenix-Mesa-Scottsdale,85204,Mesa (East),HVAC/Plumbing/Electrical,120,200,Suburban,$55K,Large residential area
+5,Phoenix-Mesa-Scottsdale,85210,Mesa (South),HVAC/Plumbing/Electrical,100,180,Suburban,$55K,Growing south Mesa
+5,Phoenix-Mesa-Scottsdale,85233,Gilbert (Central),HVAC/Plumbing/Electrical,100,180,Suburban,$90K,Family-oriented suburb
+5,Phoenix-Mesa-Scottsdale,85234,Gilbert (North),HVAC/Plumbing/Electrical,100,180,Suburban,$95K,High growth area
+5,Phoenix-Mesa-Scottsdale,85296,Gilbert (South),HVAC/Plumbing/Electrical,100,180,Suburban,$100K,Newest development
+6,Charlotte-Concord,28269,University City/Highland Creek,General Home Services,80,150,Suburban,$65K,North Charlotte growth
+6,Charlotte-Concord,28277,Ballantyne,General Home Services,80,150,Suburban,$95K,Affluent south Charlotte
+6,Charlotte-Concord,28078,Huntersville,General Home Services,80,150,Suburban,$90K,Lake Norman corridor
+6,Charlotte-Concord,28262,University area,General Home Services,60,120,Suburban,$50K,Growing north side
+6,Charlotte-Concord,28105,Matthews,General Home Services,80,150,Suburban,$75K,Southeast suburb
+6,Charlotte-Concord,28027,Concord,General Home Services,80,150,Suburban,$65K,Cabarrus County growth
+6,Charlotte-Concord,28215,East Charlotte,General Home Services,80,150,Suburban,$45K,Underserved market
+6,Charlotte-Concord,28213,North Charlotte,General Home Services,60,120,Urban,$40K,Dense service area
+6,Charlotte-Concord,28270,South Charlotte,General Home Services,60,120,Suburban,$70K,Established residential
+6,Charlotte-Concord,28211,SouthPark,General Home Services,60,120,Urban,$80K,Premium services area
+7,Jacksonville,32256,Southside,General Home Services,80,150,Suburban,$70K,Commercial hub
+7,Jacksonville,32225,Jacksonville Beach area,General Home Services,80,150,Suburban,$65K,Coastal services
+7,Jacksonville,32244,Westside,General Home Services,80,150,Suburban,$50K,Large residential area
+7,Jacksonville,32218,Northside,General Home Services,60,120,Suburban,$45K,Growing north corridor
+7,Jacksonville,32210,Westside,General Home Services,60,120,Suburban,$50K,Established area
+7,Jacksonville,32246,Intracoastal,General Home Services,80,150,Suburban,$75K,Waterfront community
+7,Jacksonville,32257,Mandarin,General Home Services,80,150,Suburban,$70K,Family suburb
+7,Jacksonville,32224,Ponte Vedra area,General Home Services,60,120,Suburban,$90K,Affluent coastal
+7,Jacksonville,32216,Southside,General Home Services,80,150,Suburban,$55K,Core services area
+7,Jacksonville,32223,Mandarin South,General Home Services,60,120,Suburban,$75K,Growing south
+8,Dallas-Fort Worth,75035,Frisco (East),General Home Services,120,200,Suburban,$120K,High growth suburb
+8,Dallas-Fort Worth,75034,Frisco (West),General Home Services,120,200,Suburban,$115K,Tech corridor
+8,Dallas-Fort Worth,76226,Argyle/Denton area,General Home Services,80,150,Suburban,$110K,North DFW growth
+8,Dallas-Fort Worth,76227,Denton (South),General Home Services,80,150,Suburban,$75K,University area growth
+8,Dallas-Fort Worth,75078,Prosper,General Home Services,80,150,Suburban,$130K,Fastest growing suburb
+8,Dallas-Fort Worth,76262,Roanoke/Trophy Club,General Home Services,80,150,Suburban,$105K,NW corridor
+8,Dallas-Fort Worth,75028,Flower Mound,General Home Services,100,180,Suburban,$120K,Established affluent
+8,Dallas-Fort Worth,75077,Lewisville,General Home Services,100,180,Suburban,$70K,Dense commercial area
+8,Dallas-Fort Worth,76247,Justin/NW Denton,General Home Services,60,120,Suburban,$85K,Emerging suburb
+8,Dallas-Fort Worth,75071,McKinney (East),General Home Services,100,180,Suburban,$90K,East corridor growth
+9,Indianapolis,46256,Castleton/NE side,General Home Services,80,130,Suburban,$55K,Commercial hub
+9,Indianapolis,46220,Broad Ripple area,General Home Services,60,120,Urban,$55K,Dense services
+9,Indianapolis,46240,Nora/North Central,General Home Services,60,120,Suburban,$60K,Central corridor
+9,Indianapolis,46260,Carmel/North side,General Home Services,60,120,Suburban,$70K,Affluent north
+9,Indianapolis,46268,Pike Township,General Home Services,60,120,Suburban,$50K,West side growth
+9,Indianapolis,46237,Southport/Greenwood,General Home Services,80,130,Suburban,$55K,South side hub
+9,Indianapolis,46227,South Side,General Home Services,60,120,Suburban,$50K,Established residential
+9,Indianapolis,46203,Near Eastside,General Home Services,80,130,Urban,$40K,Underserved market
+9,Indianapolis,46239,Warren Township,General Home Services,60,120,Suburban,$50K,East side growth
+9,Indianapolis,46234,West Side,General Home Services,60,120,Suburban,$55K,Commercial corridor
+10,Kansas City,64157,Northland (NE),General Home Services,60,120,Suburban,$80K,Growing north KC
+10,Kansas City,64158,Northland (Liberty adj.),General Home Services,60,120,Suburban,$75K,Liberty corridor
+10,Kansas City,66062,Olathe (Central),General Home Services,70,130,Suburban,$80K,Johnson County hub
+10,Kansas City,66061,Olathe (East),General Home Services,60,120,Suburban,$65K,Established area
+10,Kansas City,64152,Platte County/Northland,General Home Services,60,120,Suburban,$80K,NW growth corridor
+10,Kansas City,64151,North KC/Gladstone,General Home Services,60,120,Suburban,$60K,North metro
+10,Kansas City,64119,Nashua/NE KC,General Home Services,60,120,Suburban,$60K,East of Northland
+10,Kansas City,64118,Gladstone/NKC,General Home Services,60,120,Suburban,$55K,Established suburb
+10,Kansas City,66209,Leawood,General Home Services,50,100,Suburban,$120K,Affluent - premium services
+10,Kansas City,66210,Lenexa,General Home Services,60,120,Suburban,$75K,Business park corridor
